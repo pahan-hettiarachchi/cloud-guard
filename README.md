@@ -10,6 +10,17 @@
 
 > **Starter status:** Not a complete cloud security assessment. IAM MFA findings are an inventory signal, not proof of interactive sign-in risk. Policy checks are syntactic, not effective-permission analysis. Severity and scoring are illustrative.
 
+## Demo Video
+
+https://github.com/user-attachments/assets/42fb0f48-a62a-4d0d-b0a1-1eb69f31c5c4
+
+## Screenshots
+
+| | |
+| --- | --- |
+| ![CloudGuard screenshot 1](screenshots/Screenshot%202026-12-30%20214658.png) | ![CloudGuard screenshot 2](screenshots/Screenshot%202026-12-30%20214709.png) |
+| ![CloudGuard screenshot 3](screenshots/Screenshot%202026-12-30%20214805.png) | |
+
 ## Architecture
 
 `IAM policy JSON / AWS IAM / Terraform files → scanners → normalized findings → risk score → JSON/CSV → Streamlit dashboard`
@@ -64,7 +75,7 @@ Tests cover policy positives/negatives, IAM pagination, risk scoring, Checkov pa
 
 ## Dashboard
 
-Run `streamlit run dashboard/app.py`. It shows total findings, severity counts, a basic risk score, filters and JSON download. Add an actual screenshot to `docs/screenshots/dashboard.png` after running it.
+Run `streamlit run dashboard/app.py`. It shows total findings, severity counts, a risk score, filters, detailed finding cards, and JSON/CSV downloads.
 
 ## Reports
 
@@ -84,7 +95,3 @@ The CLI writes `reports/findings.json` and `reports/findings.csv`. Reports and T
 ## Responsible use
 
 Run only against AWS accounts and repositories you are authorized to audit. The application does not apply Terraform or change AWS resources. Never commit AWS credentials, raw Terraform state or sensitive reports.
-
-## License
-
-No license selected yet. Add an appropriate `LICENSE` file before publishing under an open-source license.
