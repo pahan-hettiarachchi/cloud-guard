@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.pyc
+.env
+*.tfstate*
+*.tfplan
+*.tfplan.json
+.terraform/
+reports/*.json
+reports/*.csv
+reports/*.sarif
+!reports/.gitkeep

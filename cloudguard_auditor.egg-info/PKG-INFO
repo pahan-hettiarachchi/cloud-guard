@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: cloudguard-auditor
+Version: 0.1.0
+Summary: Read-only AWS IAM and Terraform security auditor
+Requires-Python: >=3.12
+Requires-Dist: boto3<2,>=1.34
+Requires-Dist: checkov<4,>=3
+Requires-Dist: streamlit<2,>=1.35
+Requires-Dist: pandas<4,>=2
+Provides-Extra: dev
+Requires-Dist: pytest<10,>=8; extra == "dev"
+Requires-Dist: pytest-cov<8,>=5; extra == "dev"
+Requires-Dist: ruff<1,>=0.6; extra == "dev"
+Requires-Dist: bandit<2,>=1.7; extra == "dev"
+Requires-Dist: moto[iam]<6,>=5; extra == "dev"
